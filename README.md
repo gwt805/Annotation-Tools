@@ -48,6 +48,7 @@
 - supeivise: [https://supervise.ly/lidar-3d-cloud](https://supervise.ly/lidar-3d-cloud)
 - L-CAS: [https://github.com/yzrobot/cloud_annotation_tool/tree/devel](https://github.com/yzrobot/cloud_annotation_tool/tree/devel)
 - SCALABEL: [https://github.com/scalabel/scalabel](https://github.com/scalabel/scalabel)
+- pcdeditor: [https://github.com/seqsense/pcdeditor](https://github.com/seqsense/pcdeditor)
 
 
 ### 文本
